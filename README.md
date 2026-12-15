@@ -6,6 +6,7 @@
 <div align="center">
 
 𓏵‧₊˚ ┊　[Sign our ATA?](https://ignit3dfl4mez.atabook.org/)　⸝⸝　[Our Discord](http://discord.com/users/137294942431740320)
+
 𓏵‧₊˚ ┊　Curious of our plans and notes when it comes to our skins? Look [here](https://ignitedflamezatpt.carrd.co/)!
 </div>
 
