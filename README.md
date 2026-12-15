@@ -32,9 +32,19 @@ _About Us!_
 
 ༉‧₊˚.　ADHD, Bipolar, Social Anxiety, Type 1 Diabetes　⸝⸝　Anger, Abandonment and Jealousy Issues.
 
+༉‧₊˚.　Transmasc, Omnisexual, Genderfluid, Polyamorous and Selectively Lithromantic
+
 ༉‧₊˚.　We have horrid social cues, so please use [tonetags](https://tonetags.carrd.co/) around us! Click the word for a carrd with tonetags!
 
 ༉‧₊˚.　We are a high-school student! Sometimes we'll quit responding, that's probably because we're afk. This also applies to sleeping, as we sometimes will keep the game open while we sleep. We will try to make it clear so you don't take it as us ignoring you or us being occupied, but we may forget!
+
+༉‧₊˚.　We also have like the worst memory so if your randomly unadded then we are like so sorry
+
+︵︵︵︵︵︵︵︵︵︵︵︵
+
+༉‧₊˚.　Fictionkin　&　Yumeshipper
+
+༉‧₊˚.　Fandoms/Interests: TMIRB　⸝⸝　Forsaken　⸝⸝　Itz_SkeetPlayz　⸝⸝　SFAWTDE　⸝⸝　AReGect　⸝⸝　DOD　⸝⸝　DW　⸝⸝　Pressure　⸝⸝　Murder Drones　⸝⸝　TADC　⸝⸝　Regretevator　⸝⸝　Luluyam　⸝⸝　Cookie Run　⸝⸝　Phighting　⸝⸝　Epic: The Musical　⸝⸝　Hamilton: The Musical　⸝⸝　PWNed By 14:00　⸝⸝　SMG4　⸝⸝　Deltarune　⸝⸝　MLP　⸝⸝　Backrooms　⸝⸝　FNAF
 
 <div align="center">
 
