@@ -4,9 +4,9 @@
 </div>
 
 <div align="center">
-𓏵‧₊˚ ┊　[Sign our ATA?](https://ignit3dfl4mez.atabook.org/)　⸝⸝　[Our Discord](http://discord.com/users/1372949424317403207)
+𓏵‧₊˚ ┊　 Sign our ATA? https://ignit3dfl4mez.atabook.org/　⸝⸝　Our Discord http://discord.com/users/1372949424317403207
 </div>
-𓏵‧₊˚ ┊　Curious of our plans and notes when it comes to our skins? Look [here](https://ignitedflamezatpt.carrd.co/)!
+𓏵‧₊˚ ┊　Curious of our plans and notes when it comes to our skins? Look here https://ignitedflamezatpt.carrd.co/ !
 
 
 <div align="center">
