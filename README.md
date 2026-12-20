@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://adriansblinkiecollection.neocities.org/dividers/glitterstrawberries.gif)
+![](https://adriansblinkiecollection.neocities.org/dividers/blooddivider.gif)
 </div>
 
 <div align="center">
@@ -9,12 +9,12 @@
 
 ༉‧₊˚.　Curious of our plans and notes when it comes to our skins? Look [here](https://ignitedflamezatpt.carrd.co/)!
 
-༉‧₊˚.　Matching W/ Nobody　⸝⸝　PFP by Poilubsu on X, find them [here](https://x.com/poilubsu)!
+༉‧₊˚.　Matching W/ Nobody　⸝⸝　PFP by yuviarien / hixaru_indou on X !
 </div>
 
 <div align="center">
 
-![](https://adriansblinkiecollection.neocities.org/dividers/glitterstrawberries.gif)
+![](https://adriansblinkiecollection.neocities.org/dividers/blooddivider.gif)
 </div>
 
 <div align="right">
@@ -48,7 +48,7 @@ _About Us!_
 
 <div align="center">
 
-![](https://adriansblinkiecollection.neocities.org/dividers/glitterstrawberries.gif)
+![](https://adriansblinkiecollection.neocities.org/dividers/blooddivider.gif)
 </div>
 
 <div align="right">
@@ -60,7 +60,7 @@ _Where We Can Be Found on PonyTown!_
 
 <div align="center">
 
-![](https://adriansblinkiecollection.neocities.org/dividers/glitterstrawberries.gif)
+![](https://adriansblinkiecollection.neocities.org/dividers/blooddivider.gif)
 </div>
 
 <div align="right">
@@ -80,7 +80,7 @@ _Our Moots/Close People!_
 
 <div align="center">
 
-![](https://adriansblinkiecollection.neocities.org/dividers/glitterstrawberries.gif)
+![](https://adriansblinkiecollection.neocities.org/dividers/blooddivider.gif)
 </div>
 
 <div align="right">
@@ -92,7 +92,7 @@ _Our Rules._
 
 <div align="center">
 
-![](https://adriansblinkiecollection.neocities.org/dividers/glitterstrawberries.gif)
+![](https://adriansblinkiecollection.neocities.org/dividers/blooddivider.gif)
 </div>
 
 ![](https://adriansblinkiecollection.neocities.org/stamps/d11.gif)
