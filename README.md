@@ -22,7 +22,7 @@
 _About Us!_
 </div>
 
-༉‧₊˚.　Carnage, Vine, Front, Skin
+༉‧₊˚.　Carnage, Satellite, Front, Skin
 
 ༉‧₊˚.　6teen　⸝⸝　01/29
 
@@ -44,7 +44,7 @@ _About Us!_
 
 ༉‧₊˚.　Fictionkin　&　Yumeshipper
 
-༉‧₊˚.　Fandoms/Interests: TMIRB　⸝⸝　Forsaken　⸝⸝　Itz_SkeetPlayz　⸝⸝　SFAWTDE　⸝⸝　AReGect　⸝⸝　DOD　⸝⸝　DW　⸝⸝　Pressure　⸝⸝　Murder Drones　⸝⸝　TADC　⸝⸝　Regretevator　⸝⸝　Luluyam　⸝⸝　Cookie Run　⸝⸝　Phighting　⸝⸝　Epic: The Musical　⸝⸝　Hamilton: The Musical　⸝⸝　PWNed By 14:00　⸝⸝　SMG4　⸝⸝　Deltarune　⸝⸝　MLP　⸝⸝　Backrooms　⸝⸝　FNAF
+༉‧₊˚.　Fandoms/Interests: TMIRB　⸝⸝　Forsaken　⸝⸝　Itz_SkeetPlayz　⸝⸝　SFAWTDE　⸝⸝　AReGect　⸝⸝　DOD　⸝⸝　DW　⸝⸝　Pressure　⸝⸝　Murder Drones　⸝⸝　TADC　⸝⸝　Regretevator　⸝⸝　Luluyam　⸝⸝　Phighting　⸝⸝　Epic: The Musical　⸝⸝　Hamilton: The Musical　⸝⸝　PWNed By 14:00　⸝⸝　SMG4　⸝⸝　Deltarune　⸝⸝　MLP　⸝⸝　Backrooms　⸝⸝　FNAF
 
 <div align="center">
 
@@ -88,7 +88,7 @@ _Our Moots/Close People!_
 _Our Rules._
 </div>
 
-༉‧₊˚.　DNIs: Generally Problematic Supporters and/or People　⸝⸝　T.R.A.S.H.　⸝⸝　Disorder Fakers & Attention Seekers　⸝⸝　Zoos, Preds and Pedos　⸝⸝　12- and 18+ without permission (as we have friends of those age groups as we've gotten comfortable with being around them)　⸝⸝　Trump/Ice Supporters　⸝⸝　PT Skin Stealers (Most of our skins are DO NOT COPY. Inspo is fine, but you have to ask.)
+༉‧₊˚.　DNIs: Generally Problematic Supporters and/or People　⸝⸝　T.R.A.S.H.　⸝⸝　Disorder Fakers & Attention Seekers　⸝⸝　Zoos, Preds and Pedos　⸝⸝　12- and 18+ without permission (as we have friends of those age groups as we've gotten comfortable with being around them)　⸝⸝　Trump/Ice Supporters　⸝⸝　PT Skin Stealers (Most of our skins are DO NOT STEAL. Inspo is fine, but you have to ask.)
 
 <div align="center">
 
