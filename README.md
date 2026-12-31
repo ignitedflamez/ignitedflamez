@@ -22,7 +22,7 @@
 _About Us!_
 </div>
 
-༉‧₊˚.　Carnage, Satellite, Front, Skin
+༉‧₊˚.　Satellite, Front, Skin
 
 ༉‧₊˚.　6teen　⸝⸝　01/29
 
